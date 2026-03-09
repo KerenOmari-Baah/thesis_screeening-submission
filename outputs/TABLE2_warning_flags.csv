@@ -1,0 +1,11 @@
+ticker,flag_cash_conversion,flag_low_margin,flag_low_roa,flag_high_vol,warning_score
+DBK.DE,1,1,1,0,3
+JPM,1,0,0,1,2
+UBSG.SW,0,1,0,1,2
+BNP.PA,0,0,1,0,1
+WFC,1,0,0,0,1
+BARC.L,0,0,1,0,1
+MS,1,0,0,0,1
+GS,0,0,0,1,1
+BAC,0,0,0,0,0
+ISP.MI,0,0,0,0,0
